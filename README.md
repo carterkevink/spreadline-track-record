@@ -12,4 +12,4 @@ How returns are counted: each day's book is entered at the close of the NEXT tra
 was decided on. Stock deals are hedged; cash earns the 13-week T-bill; trading costs and borrow fees are not
 counted. This is a paper portfolio for research, not investment advice.
 
-The research and the full site: see the Spreadline dashboard.
+The research and the full site: [spreadline.onrender.com](https://spreadline.onrender.com).
